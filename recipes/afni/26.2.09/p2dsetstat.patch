@@ -1,0 +1,31 @@
+--- packaging/installation_components.txt.org	2026-11-02 21:47:37.783610414 +0000
++++ packaging/installation_components.txt	2026-11-02 21:48:12.596592264 +0000
+@@ -496,7 +496,7 @@
+ @xyz_to_ijk, tcsh
+ CMakeLists.txt, tcsh
+ bin, tcsh
+-dsetstat2p, tcsh
++dsetstat2p, corebinaries
+ fat_proc_align_anat_pair, tcsh
+ fat_proc_axialize_anat, tcsh
+ fat_proc_connec_vis, tcsh
+@@ -509,7 +509,7 @@
+ fat_proc_imit2w_from_t1w, tcsh
+ fat_proc_map_to_dti, tcsh
+ fat_proc_select_vols, tcsh
+-p2dsetstat, tcsh
++p2dsetstat, corebinaries
+ suma_change_spec, tcsh
+ 1d_tool.py, python
+ 1dplot.py, python
+--- src/CMakeLists_binaries.txt.org	2026-11-03 17:52:39.240064947 +0000
++++ src/CMakeLists_binaries.txt	2026-11-03 17:58:22.389991445 +0000
+@@ -209,6 +209,8 @@
+   unu
+   whereami
+   whirlgif
++  p2dsetstat
++  dsetstat2p
+ )
+ 
+   add_afni_executable(${target} ${target}.c)

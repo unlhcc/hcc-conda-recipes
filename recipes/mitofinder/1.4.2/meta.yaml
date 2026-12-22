@@ -1,0 +1,56 @@
+{% set name = "MitoFinder" %}
+{% set version = "1.4.2" %}
+{% set sha256 = "2d6d3925fb014777df97f272134143cc518944ae05d000a44ada2862d46ec95a" %}
+
+package:
+    name: {{ name|lower }}
+    version: {{ version }}
+
+source:
+    url: https://github.com/RemiAllio/{{ name }}/archive/v{{ version }}.tar.gz
+    sha256: {{ sha256 }}
+    patches:
+      - python.patches
+
+build:
+  number: 0
+  run_exports:
+    - {{ pin_subpackage(name|lower, max_pin="x") }}
+
+requirements:
+  build:
+    - {{ compiler('c') }}
+    - {{ stdlib('c') }}
+    - make
+    - autoconf
+    - automake
+    - libtool
+  host:
+    - python 2.7
+  run:
+    - python 2.7
+    - biopython
+    - blast
+    - openjdk
+    - pandas
+    - megahit
+    - trnascan-se
+    - spades
+    - idba
+    - pillow
+
+test:
+  commands:
+    - mitofinder -h
+
+about:
+    home: https://github.com/RemiAllio/MitoFinder
+    license: Custom OSS
+    license_family: Other
+    license_file: "License/LICENSE"
+    summary: Mitofinder is a pipeline to assemble mitochondrial genomes and annotate mitochondrial genes from trimmed read sequencing data.
+    dev_url: https://github.com/RemiAllio/MitoFinder
+
+extra:
+  skip-lints:
+    - in_other_channels

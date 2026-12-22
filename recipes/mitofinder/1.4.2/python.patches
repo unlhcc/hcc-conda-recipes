@@ -1,0 +1,128 @@
+--- circularizationCheck.py.old	2026-12-22 06:28:41.022404120 +0000
++++ circularizationCheck.py	2026-12-22 06:29:02.007390157 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.0
+ #Author: Alex Schomaker - alexschomaker@ufrj.br
+ #LAMPADA - IBQM - UFRJ
+--- export_mitochondrial_contigs.py.org	2026-12-22 06:29:41.188364088 +0000
++++ export_mitochondrial_contigs.py	2026-12-22 06:29:51.855356991 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- extract_genes.py.org	2026-12-22 06:30:13.927342305 +0000
++++ extract_genes.py	2026-12-22 06:30:23.883335679 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- extract_seq.py.org	2026-12-22 06:30:59.448312018 +0000
++++ extract_seq.py	2026-12-22 06:31:09.382305408 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- FirstBuildChecker.py.org	2026-12-22 06:31:35.676287914 +0000
++++ FirstBuildChecker.py	2026-12-22 06:31:43.571282663 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.0
+ #Author: Alex Schomaker - alexschomaker@ufrj.br
+ #LAMPADA - IBQM - UFRJ
+--- genbankOutput.py.org	2026-12-22 06:32:03.093269674 +0000
++++ genbankOutput.py	2026-12-22 06:32:10.279264893 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- geneChecker_fasta_gaps.py.org	2026-12-22 06:32:57.230233656 +0000
++++ geneChecker_fasta_gaps.py	2026-12-22 06:33:10.565224784 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4.2
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- geneChecker_fasta.py.org	2026-12-22 06:33:45.235201719 +0000
++++ geneChecker_fasta.py	2026-12-22 06:33:57.384193634 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4.2
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- geneChecker.py.org	2026-12-22 06:34:30.032171909 +0000
++++ geneChecker.py	2026-12-22 06:34:38.750166109 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4.2
+ #Author: Allio Remi & Alex Schomaker
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- mitofinder.org	2026-12-22 06:35:10.213145170 +0000
++++ mitofinder	2026-12-22 06:35:17.465140345 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4.2
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #CBGP - INRAe - ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- tRNAscanChecker.py.org	2026-12-22 06:35:52.757116854 +0000
++++ tRNAscanChecker.py	2026-12-22 06:35:59.648112268 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- sort_gff.py.org	2026-12-22 06:36:15.622101633 +0000
++++ sort_gff.py	2026-12-22 06:36:24.252095886 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- runMetaspades.py.org	2026-12-22 06:36:47.243080582 +0000
++++ runMetaspades.py	2026-12-22 06:36:55.331075198 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- runMegahit.py.org	2026-12-22 06:37:19.003059442 +0000
++++ runMegahit.py	2026-12-22 06:37:27.601053720 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- runIDBA.py.org	2026-12-22 06:38:03.401029893 +0000
++++ runIDBA.py	2026-12-22 06:38:10.091025442 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ
+--- rename_fasta_seqID.py.org	2026-12-22 06:38:31.541011167 +0000
++++ rename_fasta_seqID.py	2026-12-22 06:38:37.778007015 +0000
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python2.7
++#!/opt/anaconda1anaconda2anaconda3/bin/python
+ #Version: 1.4
+ #Authors: Allio Remi & Schomaker-Bastos Alex
+ #ISEM - CNRS - LAMPADA - IBQM - UFRJ

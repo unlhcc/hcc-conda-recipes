@@ -1,0 +1,32 @@
+--- Mitofinder.config.org	2026-12-24 01:02:21.118624212 +0000
++++ Mitofinder.config	2026-12-24 01:04:33.961524686 +0000
+@@ -3,22 +3,22 @@
+ ###################################################
+ 
+ #folder for megahit
+-megahitfolder = default
++megahitfolder = CONFIG_BIN
+ 
+ #folder for Arwen
+-arwenfolder = default
++arwenfolder = CONFIG_BIN
+ 
+ #folder for Blast
+-blastfolder = default
++blastfolder = CONFIG_BIN
+ 
+ #folder for idba
+-idbafolder = default
++idbafolder = CONFIG_BIN
+ 
+ #folder for MetaSpades
+-metaspadesfolder = default
++metaspadesfolder = CONFIG_BIN
+ 
+ #folder for tRNAscan-SE
+-trnascanfolder = default
++trnascanfolder = CONFIG_BIN
+ 
+ #folder for MitFi
+-mitfifolder = default
++mitfifolder = CONFIG_BIN

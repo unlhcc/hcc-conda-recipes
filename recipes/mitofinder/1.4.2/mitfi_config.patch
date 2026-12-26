@@ -1,0 +1,20 @@
+--- mitfi/mitfi_config.txt.org	2026-12-26 19:41:21.650484544 +0000
++++ mitfi/mitfi_config.txt	2026-12-26 19:42:12.365453439 +0000
+@@ -4,7 +4,7 @@
+ ! but no not remove this file or any of the parameters!
+ 
+ # Infernal cmsearch call
+-infernalCall = ./infernal-1.0.2/src/cmsearch
++infernalCall = cmsearch
+ 
+ # mpirun call for parallel processing of Infernal
+ # only if cores > 1, otherwise leave as default
+@@ -15,7 +15,7 @@
+ 
+ # File containing genetic codes 
+ # ftp://ftp.ncbi.nih.gov/entrez/misc/data/gc.prt
+-CodeFile = gc.prt
++CodeFile = CONFIG_BIN/mitfi/gc.prt
+ 
+ # Genetic code id
+ code = 5

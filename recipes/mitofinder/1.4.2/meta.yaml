@@ -12,6 +12,7 @@ source:
     patches:
       - python.patches
       - config.patch
+      - mitfi_config.patch
 
 build:
   number: 0

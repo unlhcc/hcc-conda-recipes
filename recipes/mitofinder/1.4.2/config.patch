@@ -29,4 +29,4 @@
  
  #folder for MitFi
 -mitfifolder = default
-+mitfifolder = CONFIG_BIN
++mitfifolder = CONFIG_BIN/mitfi/
